@@ -3,3 +3,4 @@
 node_name: pf400
 node_description: MADSci node for controlling PF400, plate handler robot
 node_module_name: pf400
+lab_url: http://parker.cels.anl.gov:8000

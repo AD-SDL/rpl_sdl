@@ -2,7 +2,7 @@ services:
   # * Databases and infra
   rpl_mongodb:
     container_name: rpl_mongodb
-    image: mongo:8.0
+    image: mongo:latest
     profiles:
       - infra
       - managers

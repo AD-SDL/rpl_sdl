@@ -8,3 +8,5 @@ workcell_nodes:
   ot2_gamma: http://parker.cels.anl.gov:2003/
     #  ot2_beta: http://parker.cels.anl.gov:2004/
   barty: http://kirby.cels.anl.gov:8000/
+  prusa_alpha: http://parker.cels.anl.gov:2006/
+  camera_2: http://parker.cels.anl.gov:2007/

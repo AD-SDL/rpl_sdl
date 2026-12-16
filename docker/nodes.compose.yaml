@@ -12,13 +12,13 @@ services:
     environment:
       - USER_ID=1000
       - GROUP_ID=1000
-      - NODE_CAMERA_ADDRESS=/dev/video0
+      - NODE_CAMERA_ADDRESS=/dev/video2
       - NODE_URL=http://parker.cels.anl.gov:2000
     env_file: ../.env
     network_mode: host
     privileged: true
     devices:
-      - /dev/video0:/dev/video0
+      - /dev/video2:/dev/video2
     volumes:
       - ../nodes/camera_1/settings.yaml:/home/madsci/settings.yaml
       - ../.madsci:/home/madsci/.madsci
@@ -37,6 +37,7 @@ services:
       - GROUP_ID=1000
       - NODE_PF400_IP=146.137.240.35
       - NODE_URL=http://parker.cels.anl.gov:2002
+      - LAB_URL=http://parker.cels.anl.gov:8000
     env_file: ../.env
     network_mode: host
     volumes:
